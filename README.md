@@ -14,7 +14,7 @@ Always open to collaborating on open source.
 
 ## Projects I'm proud of
 
-- **GoFreelance** ([backend](https://github.com/ShoubraTeam/gofreelance-backend), [frontend](https://github.com/ShoubraTeam/gofreelance-frontend))**:** my graduation project, where I led the team building an AI-powered freelancing platform with Spring Boot, PostgreSQL, and Next.js
+- **[GoFreelance](https://github.com/ShoubraTeam/gofreelance-backend):** my graduation project, where I led the team building an AI-powered freelancing platform with Spring Boot, PostgreSQL, and Next.js
 - **[goredis](https://github.com/devkarim/goredis):** a Redis clone in Go with sharding, persistence, key expiration, and LRU/FIFO eviction
 - **[distributed-systems-mit](https://github.com/devkarim/distributed-systems-mit):** MIT 6.5840 labs in Go, with MapReduce and a linearizable key/value server done so far
 - **[sort-visualizer](https://github.com/devkarim/sort-visualizer):** a sorting algorithm visualizer built with Rust and raylib
