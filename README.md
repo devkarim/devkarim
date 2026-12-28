@@ -2,6 +2,9 @@
 <a href="https://linkedin.com/in/devkarim" target="_blank">
 <img alt="linkedin" src="https://img.shields.io/badge/linkedin-%230A66C2?style=for-the-badge&logo=linkedin">
 </a>
+<a href="https://x.com/karimwaelsakr" target="_blank">
+<img alt="twitter" src="https://img.shields.io/badge/twitter-black?style=for-the-badge&logo=x&logoColor=white">
+</a>
 <a href="mailto:contact@karimwael.com" target="_blank">
 <img alt="mail" src="https://img.shields.io/badge/email-contact-white?style=for-the-badge&logo=gmail">
 </a>
