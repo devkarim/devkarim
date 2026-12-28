@@ -1,14 +1,6 @@
-<p>
-<a href="https://linkedin.com/in/devkarim" target="_blank">
-<img alt="linkedin" src="https://img.shields.io/badge/linkedin-%230A66C2?style=for-the-badge&logo=linkedin">
-</a>
-<a href="https://x.com/karimwaelsakr" target="_blank">
-<img alt="twitter" src="https://img.shields.io/badge/twitter-black?style=for-the-badge&logo=x&logoColor=white">
-</a>
-<a href="mailto:contact@karimwael.com" target="_blank">
-<img alt="mail" src="https://img.shields.io/badge/email-contact-white?style=for-the-badge&logo=gmail">
-</a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-devkarim-0A66C2?style=for-the-badge)](https://linkedin.com/in/devkarim)
+[![Email](https://img.shields.io/badge/Email-contact@karimwael.com-EA4335?style=for-the-badge)](mailto:contact@karimwael.com)
+[![Twitter](https://img.shields.io/badge/Twitter-@karimwaelsakr-1DA1F2?style=for-the-badge)](https://x.com/karimwaelsakr)
 
 Hi, I’m Karim. I’ve been programming since 2016, and I love systems and backend engineering: distributed systems, operating systems, networking, databases, and how things work under the hood.
 
