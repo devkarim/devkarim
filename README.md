@@ -8,7 +8,7 @@
 </a>
 </p>
 
-Hi, I’m Karim. I’ve been programming since 2016, and I love systems and backend engineering: distributed systems, operating systems, networking, databases, algorithms, and how things work under the hood.
+Hi, I’m Karim. I’ve been programming since 2016, and I love systems and backend engineering: distributed systems, operating systems, networking, databases, and how things work under the hood.
 
 Always open to collaborating on open source.
 
