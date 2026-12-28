@@ -12,23 +12,6 @@ Hi, I’m Karim. I’ve been programming since 2016, and I love systems and back
 
 Always open to collaborating on open source.
 
-## Me
-
-### Currently Learning
-- Backend Engineering.
-- Advanced Java.
-- Java Spring.
-- Databases Internals.
-- Advanced Algorithms.
-
-### Projects I've worked on
-- [Discord Clone](https://discord-clone.karimwael.com) ([repo](https://github.com/devkarim/discord-clone))
-- [Spotify Clone](https://spotify-clone.karimwael.com) ([repo](https://github.com/devkarim/spotify-clone))
-- [Admin Store](https://admin.ecommerce-fake.karimwael.com) ([repo](https://github.com/devkarim/ecommerce-fake-admin))
-- [Store](https://ecommerce-fake.karimwael.com) ([repo](https://github.com/devkarim/ecommerce-fake))
-- [Elyra Games](https://elyragames.netlify.app) ([repo](https://github.com/ElyraTeam/MinigamesWeb))
-- [Polls](https://polls.karimwael.com) ([repo](https://github.com/devkarim/polls))
-
 ## What I do
 
 ### Languages I can work with  
