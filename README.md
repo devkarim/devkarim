@@ -1,4 +1,3 @@
-### 👋 Karim —❖— @devkarim
 <p>
 <a href="https://linkedin.com/in/devkarim" target="_blank">
 <img alt="linkedin" src="https://img.shields.io/badge/linkedin-%230A66C2?style=for-the-badge&logo=linkedin">
