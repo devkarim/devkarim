@@ -84,9 +84,3 @@ Always open to collaborating on open source.
 ## Github Stats  
 ![Stats](./profile/stats.svg)
 ![Top Languages](./profile/top-langs.svg)
-
-
-<br/> 
-<div align="center">
-  <img alt="counter" src="https://encj6tx5kstrvc9.m.pipedream.net" align="center">
-</div>
