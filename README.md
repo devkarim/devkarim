@@ -14,11 +14,11 @@ Always open to collaborating on open source.
 
 ## What I work with
 
-- **Languages:** Go, Java, C, C++, TypeScript, Python
-- **Backend:** Spring, Node.js, Express
+- **Languages:** Go, Java, C, C++, TypeScript, JavaScript, Python, Dart, PHP, HTML, CSS, Rust (basic)
+- **Backend:** Spring, Node.js, Express, Prisma, Strapi, WordPress
 - **Databases:** PostgreSQL, MySQL, MongoDB, Redis
-- **Tools:** Linux, Docker, Git
-- **Also used:** React, Next.js
+- **Frontend:** React, Next.js, Redux, Tailwind CSS, Material UI, Chakra UI, Styled Components, Bootstrap
+- **Tools & other:** Linux, Docker, Git, Electron, Arduino, Figma
 
 ## Github Stats  
 ![Stats](./profile/stats.svg)
